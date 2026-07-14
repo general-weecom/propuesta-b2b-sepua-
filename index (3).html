@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sēpua business · El aroma de tu negocio en 40 segundos</title>
+<meta name="description" content="Difusores profesionales en renta con el aroma diseñado para tu tipo de espacio. Haz el test y descubre tu aroma ideal. Sin inversión inicial, sin permanencia.">
+<meta name="theme-color" content="#1D1B21">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ==========================================================
+   IDENTIDAD REAL sēpua — colores extraídos del sitio:
+   crema #F0E6D9 · negro #1D1B21 · gris tarjeta #E5E7EB
+   Tipografía: geométrica redondeada (Poppins ≈ la del sitio)
+   ========================================================== */
+:root{
+  --cream:#F0E6D9;
+  --cream-lt:#F7F1E9;
+  --ink:#1D1B21;
+  --ink-2:#4A464F;
+  --muted:#847C72;
+  --card:#E5E7EB;
+  --line:#DFD3C3;
+  --amber:#9C7038;
+  --amber-lt:#C49A5E;
+  --f:'Poppins',-apple-system,Segoe UI,sans-serif;
+  --r:8px;
+  --rc:14px;
+  --wrap:1140px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--f);background:var(--cream);color:var(--ink);
+  font-weight:400;line-height:1.6;-webkit-font-smoothing:antialiased;font-size:16px;
+  padding-bottom:74px}
+@media(min-width:820px){body{padding-bottom:0}}
+img{max-width:100%;display:block}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 20px}
+h1,h2,h3,h4{font-weight:600;line-height:1.15;letter-spacing:-.02em}
+.eyebrow{font-size:11px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--amber);font-weight:600}
+
+/* Botones */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:15px 26px;border-radius:var(--r);font-family:var(--f);font-size:15px;
+  font-weight:500;cursor:pointer;border:1.5px solid var(--ink);text-decoration:none;
+  transition:.18s;min-height:52px;letter-spacing:-.01em}
+.btn-p{background:var(--ink);color:#fff}
+.btn-p:hover{background:#000;transform:translateY(-1px)}
+.btn-o{background:transparent;color:var(--ink)}
+.btn-o:hover{background:var(--ink);color:#fff}
+.btn-w{background:#25D366;border-color:#25D366;color:#fff}
+.btn-w:hover{background:#1EB855;border-color:#1EB855}
+.btn-lg{font-size:16px;min-height:58px;padding:17px 30px}
+
+/* Promo + header */
+.promo{background:#000;color:#fff;text-align:center;padding:10px 16px;font-size:13px;font-weight:400}
+.promo b{font-weight:600}
+header{position:sticky;top:0;z-index:60;background:rgba(240,230,217,.96);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{font-size:26px;font-weight:600;letter-spacing:-.03em;color:var(--ink);
+  text-decoration:none;display:flex;align-items:baseline;gap:7px}
+.logo i{font-style:normal;font-size:10px;font-weight:600;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--amber)}
+.nlinks{display:none;gap:26px}
+.nlinks a{color:var(--ink-2);text-decoration:none;font-size:14px;font-weight:400}
+.nlinks a:hover{color:var(--amber)}
+.nav .btn{padding:10px 18px;min-height:42px;font-size:13px}
+@media(min-width:900px){.nlinks{display:flex}}
+
+/* HERO + QUIZ */
+.hero{padding:34px 0 44px}
+.hgrid{display:grid;grid-template-columns:1fr;gap:28px;align-items:start}
+@media(min-width:960px){.hgrid{grid-template-columns:1fr 1.05fr;gap:44px;align-items:center}
+  .hero{padding:52px 0 60px}}
+.hero h1{font-size:clamp(36px,8vw,58px);margin:12px 0 14px;font-weight:600}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.hero .lead{font-size:16.5px;color:var(--ink-2);margin-bottom:18px;max-width:460px}
+.rate{display:flex;align-items:center;gap:9px;margin-bottom:18px;flex-wrap:wrap}
+.stars{color:#B9A800;font-size:15px;letter-spacing:1px}
+.rate span{font-size:13.5px;color:var(--ink-2)}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chips span{font-size:12.5px;color:var(--ink-2);background:rgba(255,255,255,.6);
+  border:1px solid var(--line);padding:6px 12px;border-radius:100px}
+
+/* QUIZ card */
+.qcard{background:var(--ink);border-radius:var(--rc);padding:22px 18px;
+  box-shadow:0 18px 50px -16px rgba(29,27,33,.4)}
+@media(min-width:600px){.qcard{padding:30px 26px}}
+.qhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;gap:10px}
+.qhead p{font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--amber-lt);font-weight:600}
+.qhead .t{font-size:11.5px;color:rgba(255,255,255,.42)}
+.qbar{height:3px;background:rgba(255,255,255,.14);border-radius:9px;margin-bottom:20px;overflow:hidden}
+.qbar i{display:block;height:100%;background:var(--amber-lt);width:0;transition:.4s;border-radius:9px}
+.qstep{display:none}.qstep.on{display:block;animation:f .38s ease}
+@keyframes f{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+.qstep h3{font-size:clamp(20px,4.4vw,25px);color:#fff;margin-bottom:16px;font-weight:500;letter-spacing:-.02em}
+.opts{display:grid;grid-template-columns:1fr;gap:8px}
+@media(min-width:520px){.opts{grid-template-columns:1fr 1fr}}
+.opt{padding:14px 15px;cursor:pointer;background:rgba(255,255,255,.05);
+  border:1.5px solid rgba(255,255,255,.16);color:#fff;text-align:left;transition:.15s;
+  font-family:var(--f);border-radius:var(--r);min-height:56px;display:flex;align-items:center}
+.opt:hover{border-color:var(--amber-lt);background:rgba(196,154,94,.14)}
+.opt.sel{border-color:var(--amber-lt);background:rgba(196,154,94,.24)}
+.opt b{display:block;font-weight:500;font-size:14.5px;letter-spacing:-.01em}
+.opt small{display:block;color:rgba(255,255,255,.46);font-size:11.5px;margin-top:1px;font-weight:300}
+.qfoot{display:flex;justify-content:space-between;align-items:center;margin-top:16px;gap:10px}
+.qback{background:none;border:none;color:rgba(255,255,255,.45);cursor:pointer;
+  font-family:var(--f);font-size:13px;padding:6px 0}
+.qback:hover{color:var(--amber-lt)}
+.qnote{font-size:11.5px;color:rgba(255,255,255,.34)}
+
+/* Resultado */
+.res{display:none}.res.on{display:block;animation:f .45s ease}
+.rtop{text-align:center;padding-bottom:20px;border-bottom:1px solid rgba(255,255,255,.14);margin-bottom:20px}
+.rtop .eyebrow{color:var(--amber-lt)}
+.rfrag{font-size:clamp(30px,7vw,44px);color:#fff;margin:6px 0 4px;font-weight:600;letter-spacing:-.03em}
+.rfam{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--amber-lt);font-weight:500}
+.notes{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:13px}
+.notes span{font-size:11.5px;border:1px solid rgba(255,255,255,.22);padding:4px 11px;
+  border-radius:100px;color:rgba(255,255,255,.74);font-weight:300}
+.rwhy{font-size:14px;color:rgba(255,255,255,.7);text-align:center;max-width:460px;
+  margin:14px auto 0;line-height:1.6;font-weight:300}
+.rkit{background:rgba(196,154,94,.1);border:1px solid rgba(196,154,94,.32);
+  border-radius:var(--r);padding:18px;margin-bottom:16px}
+.rkit .lbl{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--amber-lt);margin-bottom:10px;font-weight:600}
+.krow{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;flex-wrap:wrap}
+.krow h4{font-size:25px;color:#fff;font-weight:600;letter-spacing:-.02em}
+.krow .cov{font-size:12.5px;color:rgba(255,255,255,.55);margin-top:2px;font-weight:300}
+.kp{text-align:right}
+.kp .p{font-size:30px;color:var(--amber-lt);font-weight:600;letter-spacing:-.02em;display:block}
+.kp .u{font-size:11px;color:rgba(255,255,255,.5);font-weight:300}
+.kinc{list-style:none;margin-top:13px;padding-top:13px;border-top:1px solid rgba(255,255,255,.12);display:grid;gap:6px}
+.kinc li{font-size:12.5px;color:rgba(255,255,255,.68);padding-left:16px;position:relative;font-weight:300}
+.kinc li::before{content:"✓";position:absolute;left:0;color:var(--amber-lt);font-size:11px}
+
+/* Form */
+.fbox h4{font-size:18px;color:#fff;margin-bottom:3px;font-weight:500}
+.fbox .sub{font-size:12.5px;color:rgba(255,255,255,.5);margin-bottom:14px;font-weight:300}
+.fg{display:grid;grid-template-columns:1fr;gap:9px}
+@media(min-width:520px){.fg{grid-template-columns:1fr 1fr}}
+.fg .full{grid-column:1/-1}
+.fld{width:100%;padding:13px 14px;background:rgba(255,255,255,.06);
+  border:1.5px solid rgba(255,255,255,.18);color:#fff;font-family:var(--f);
+  font-size:15px;border-radius:var(--r);min-height:50px;font-weight:300}
+.fld::placeholder{color:rgba(255,255,255,.34)}
+.fld:focus{outline:none;border-color:var(--amber-lt);background:rgba(255,255,255,.09)}
+.fnote{font-size:11px;color:rgba(255,255,255,.38);margin-top:10px;text-align:center;font-weight:300}
+.done{display:none;text-align:center;padding:30px 12px}
+.done.on{display:block;animation:f .4s}
+.done .tk{width:46px;height:46px;border:1.5px solid var(--amber-lt);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;margin:0 auto 14px;color:var(--amber-lt);font-size:19px}
+.done h4{font-size:22px;color:#fff;margin-bottom:6px;font-weight:600}
+.done p{color:rgba(255,255,255,.55);font-size:13.5px;font-weight:300}
+
+/* Secciones */
+section{padding:52px 0}
+.sh{max-width:600px;margin-bottom:30px}
+.sh h2{font-size:clamp(26px,5.2vw,40px);margin:9px 0 10px}
+.sh p{color:var(--muted);font-size:15.5px}
+.center{margin-left:auto;margin-right:auto;text-align:center}
+
+/* Prueba social */
+.proof{background:var(--ink);color:#fff;padding:34px 0}
+.pgrid{display:grid;grid-template-columns:1fr;gap:22px;align-items:center}
+@media(min-width:760px){.pgrid{grid-template-columns:auto 1fr;gap:40px}}
+.pnum{text-align:center}
+.pnum .n{font-size:42px;font-weight:600;color:var(--amber-lt);line-height:1;letter-spacing:-.03em}
+.pnum .l{font-size:12.5px;color:rgba(255,255,255,.5);margin-top:5px;font-weight:300}
+.quote{border-left:2px solid var(--amber-lt);padding-left:18px}
+.quote p{font-size:16px;color:rgba(255,255,255,.88);font-weight:300;font-style:italic}
+.quote .who{font-size:12.5px;color:rgba(255,255,255,.45);margin-top:7px;font-style:normal}
+
+/* Por qué */
+.why3{display:grid;grid-template-columns:1fr;gap:14px}
+@media(min-width:760px){.why3{grid-template-columns:repeat(3,1fr)}}
+.w{background:var(--cream-lt);border:1px solid var(--line);border-radius:var(--rc);padding:22px}
+.w h3{font-size:17px;margin-bottom:6px;font-weight:600}
+.w p{font-size:13.5px;color:var(--muted);line-height:1.55}
+
+/* Pasos */
+.steps{display:grid;grid-template-columns:1fr;gap:16px;counter-reset:s}
+@media(min-width:760px){.steps{grid-template-columns:repeat(3,1fr)}}
+.st{padding:18px 20px;background:var(--cream-lt);border:1px solid var(--line);border-radius:var(--rc);position:relative}
+.st::before{counter-increment:s;content:counter(s);position:absolute;top:16px;right:18px;
+  font-size:30px;font-weight:600;color:var(--line);line-height:1}
+.st h3{font-size:17px;margin-bottom:5px;font-weight:600}
+.st p{font-size:13.5px;color:var(--muted);line-height:1.55}
+
+/* Planes */
+.plg{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:840px){.plg{grid-template-columns:repeat(3,1fr);align-items:start}}
+.pl{border:1.5px solid var(--line);border-radius:var(--rc);padding:26px 22px;
+  background:var(--cream-lt);position:relative;transition:.2s}
+.pl:hover{border-color:var(--amber);transform:translateY(-3px)}
+.pl.hot{border-color:var(--ink);background:#fff}
+.tag{position:absolute;top:-11px;left:22px;background:var(--ink);color:#fff;font-size:10.5px;
+  letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:100px;font-weight:600}
+.pl h3{font-size:24px;margin-bottom:3px}
+.pl .cov{font-size:13px;color:var(--muted);margin-bottom:14px}
+.pl .pr{font-size:38px;font-weight:600;letter-spacing:-.03em;line-height:1}
+.pl .pr small{font-size:13px;color:var(--muted);font-weight:400;letter-spacing:0}
+.pl .bu{font-size:12px;color:var(--muted);margin:6px 0 16px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.pl ul{list-style:none;display:grid;gap:7px;margin-bottom:18px}
+.pl li{font-size:13.5px;color:var(--ink-2);padding-left:18px;position:relative}
+.pl li::before{content:"✓";position:absolute;left:0;color:var(--amber);font-size:11px;top:2px}
+.pl .btn{width:100%}
+
+/* FAQ */
+.acc{max-width:740px;margin:0 auto;border-top:1px solid var(--line)}
+details{border-bottom:1px solid var(--line)}
+summary{padding:17px 32px 17px 0;cursor:pointer;list-style:none;font-size:15.5px;
+  position:relative;font-weight:500}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:15px;color:var(--amber);font-size:19px;font-weight:400}
+details[open] summary::after{content:"–"}
+details p{padding:0 0 17px;color:var(--muted);font-size:14px;line-height:1.65;max-width:620px}
+
+/* CTA final */
+.fin{background:var(--ink);color:#fff;text-align:center}
+.fin h2{font-size:clamp(28px,5.6vw,44px);color:#fff;margin:10px 0 12px}
+.fin h2 em{font-style:normal;color:var(--amber-lt)}
+.fin p{color:rgba(255,255,255,.6);margin-bottom:24px;font-size:15.5px;font-weight:300;
+  max-width:520px;margin-left:auto;margin-right:auto}
+.fcta{display:flex;flex-direction:column;gap:10px;justify-content:center;max-width:440px;margin:0 auto}
+@media(min-width:600px){.fcta{flex-direction:row;max-width:none}}
+
+/* Footer */
+footer{background:#141217;color:rgba(255,255,255,.45);padding:34px 0 26px;font-size:13px}
+.fr{display:flex;flex-direction:column;gap:12px;align-items:center;text-align:center}
+@media(min-width:700px){.fr{flex-direction:row;justify-content:space-between;text-align:left}}
+footer .logo{color:#fff;font-size:21px}
+footer a{color:rgba(255,255,255,.45);text-decoration:none}
+footer a:hover{color:var(--amber-lt)}
+
+/* Sticky móvil */
+.sticky{position:fixed;bottom:0;left:0;right:0;z-index:70;background:rgba(240,230,217,.97);
+  backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:10px 14px;
+  display:flex;gap:9px;transition:.3s}
+.sticky.hide{transform:translateY(120%)}
+.sticky .btn{flex:1;min-height:50px;font-size:14px;padding:12px 14px}
+.sticky .btn-w{flex:0 0 54px;padding:12px}
+@media(min-width:820px){.sticky{display:none}}
+</style>
+</head>
+<body>
+
+<div class="promo">Prueba sin costo en tu espacio · <b>Aroma incluido en la renta</b></div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo">sēpua<i>business</i></a>
+    <nav class="nlinks">
+      <a href="#test">Tu aroma ideal</a>
+      <a href="#como">Cómo funciona</a>
+      <a href="#planes">Planes</a>
+      <a href="#faq">Preguntas</a>
+    </nav>
+    <a href="#test" class="btn btn-p">Hacer el test</a>
+  </div>
+</header>
+
+<!-- HERO + QUIZ -->
+<section class="hero" id="test">
+  <div class="wrap hgrid">
+    <div>
+      <p class="eyebrow">Hoteles · Restaurantes · Spas · Retail · Oficinas</p>
+      <h1>Tu marca también <em>se huele</em>.</h1>
+      <p class="lead">Responde 4 preguntas y descubre qué aroma va con tu negocio —
+        y cuánto costaría tenerlo funcionando. Toma 40 segundos.</p>
+      <div class="rate">
+        <span class="stars">★★★★★</span>
+        <span><b>4.8/5</b> · más de 1,319 clientes</span>
+      </div>
+      <div class="chips">
+        <span>Aroma incluido</span>
+        <span>Sin inversión inicial</span>
+        <span>Sin permanencia</span>
+        <span>Facturamos</span>
+      </div>
+    </div>
+
+    <div class="qcard">
+      <div class="qhead">
+        <p id="qc">Pregunta 1 de 4</p>
+        <span class="t">40 seg · sin registro</span>
+      </div>
+      <div class="qbar"><i id="bar"></i></div>
+
+      <div class="qstep on" data-step="1">
+        <h3>¿Qué tipo de espacio quieres aromatizar?</h3>
+        <div class="opts">
+          <button class="opt" data-q="tipo" data-v="hotel"><span><b>Hotel</b><small>Lobby, pasillos, cuartos</small></span></button>
+          <button class="opt" data-q="tipo" data-v="resto"><span><b>Restaurante o café</b><small>Comedor, terraza</small></span></button>
+          <button class="opt" data-q="tipo" data-v="spa"><span><b>Spa, gym o wellness</b><small>Cabinas, área común</small></span></button>
+          <button class="opt" data-q="tipo" data-v="retail"><span><b>Retail o boutique</b><small>Piso de venta</small></span></button>
+          <button class="opt" data-q="tipo" data-v="oficina"><span><b>Oficina</b><small>Recepción, áreas de trabajo</small></span></button>
+          <button class="opt" data-q="tipo" data-v="clinica"><span><b>Clínica o consultorio</b><small>Sala de espera</small></span></button>
+        </div>
+      </div>
+
+      <div class="qstep" data-step="2">
+        <h3>¿Qué tan grande es el área principal?</h3>
+        <div class="opts">
+          <button class="opt" data-q="area" data-v="xs"><span><b>Hasta 80 m²</b><small>Local o consultorio chico</small></span></button>
+          <button class="opt" data-q="area" data-v="s"><span><b>80 – 200 m²</b><small>Boutique, café, oficina</small></span></button>
+          <button class="opt" data-q="area" data-v="m"><span><b>200 – 400 m²</b><small>Restaurante, lobby</small></span></button>
+          <button class="opt" data-q="area" data-v="l"><span><b>Más de 400 m²</b><small>Hotel, gym, nave abierta</small></span></button>
+        </div>
+      </div>
+
+      <div class="qstep" data-step="3">
+        <h3>¿Qué quieres que sienta tu cliente al entrar?</h3>
+        <div class="opts">
+          <button class="opt" data-q="mood" data-v="energia"><span><b>Energía y frescura</b><small>Despierta y limpia</small></span></button>
+          <button class="opt" data-q="mood" data-v="calma"><span><b>Calma y descanso</b><small>Baja el ritmo</small></span></button>
+          <button class="opt" data-q="mood" data-v="lujo"><span><b>Lujo y sofisticación</b><small>Envuelve, impresiona</small></span></button>
+          <button class="opt" data-q="mood" data-v="calidez"><span><b>Calidez y cercanía</b><small>Invita a quedarse</small></span></button>
+        </div>
+      </div>
+
+      <div class="qstep" data-step="4">
+        <h3>¿Cuánta gente pasa al día?</h3>
+        <div class="opts">
+          <button class="opt" data-q="flujo" data-v="bajo"><span><b>Poca</b><small>Hasta 50 personas</small></span></button>
+          <button class="opt" data-q="flujo" data-v="medio"><span><b>Media</b><small>Entre 50 y 200</small></span></button>
+          <button class="opt" data-q="flujo" data-v="alto"><span><b>Alta</b><small>Más de 200</small></span></button>
+        </div>
+      </div>
+
+      <div class="res" id="res">
+        <div class="rtop">
+          <p class="eyebrow">El aroma de tu negocio es</p>
+          <p class="rfrag" id="rFrag">—</p>
+          <p class="rfam" id="rFam">—</p>
+          <div class="notes" id="rNotes"></div>
+          <p class="rwhy" id="rWhy"></p>
+        </div>
+
+        <div class="rkit">
+          <p class="lbl">Tu equipo recomendado</p>
+          <div class="krow">
+            <div><h4 id="rDif">—</h4><p class="cov" id="rCov">—</p></div>
+            <div class="kp"><span class="p" id="rPrice">—</span><span class="u">MXN / mes</span></div>
+          </div>
+          <ul class="kinc">
+            <li>Difusor en comodato — el equipo es nuestro</li>
+            <li>Aroma <b id="rFrag2">—</b> incluido</li>
+            <li>Instalación y mantenimiento sin costo</li>
+            <li>Depósito reembolsable · Sin permanencia</li>
+          </ul>
+        </div>
+
+        <div class="fbox" id="fbox">
+          <h4>Recibe tu cotización</h4>
+          <p class="sub">Te mandamos la ficha de tu aroma y agendamos una prueba en tu espacio.</p>
+          <div class="fg">
+            <input class="fld" id="fNom" placeholder="Nombre" type="text">
+            <input class="fld" id="fNeg" placeholder="Tu negocio" type="text">
+            <input class="fld" id="fTel" placeholder="WhatsApp" type="tel">
+            <input class="fld" id="fMail" placeholder="Correo" type="email">
+            <button class="btn btn-p full btn-lg" id="send">Quiero mi cotización</button>
+          </div>
+          <p class="fnote">Sin compromiso · Te contactamos en menos de 24 h hábiles</p>
+        </div>
+
+        <div class="done" id="done">
+          <div class="tk">✓</div>
+          <h4>Listo, lo tenemos</h4>
+          <p>Te enviamos tu perfil de aroma y la cotización. Un asesor te escribe muy pronto.</p>
+        </div>
+      </div>
+
+      <div class="qfoot">
+        <button class="qback" id="back" style="visibility:hidden">← Atrás</button>
+        <span class="qnote">Ves tu resultado sin registrarte</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRUEBA SOCIAL -->
+<div class="proof">
+  <div class="wrap pgrid">
+    <div class="pnum">
+      <p class="n">4.8/5</p>
+      <p class="l">+1,319 clientes · +600 reseñas</p>
+    </div>
+    <div class="quote">
+      <p>"Lo uso para mi oficina. Tiene muy buen aroma."</p>
+      <p class="who">— Arturo, cliente sēpua</p>
+    </div>
+  </div>
+</div>
+
+<!-- POR QUÉ -->
+<section>
+  <div class="wrap">
+    <div class="sh">
+      <p class="eyebrow">Marketing olfativo</p>
+      <h2>El aroma no es decoración. Es una decisión de negocio.</h2>
+      <p>El olfato es el único sentido conectado directo con la memoria: lo primero que percibe
+        tu cliente al entrar y lo último que olvida.</p>
+    </div>
+    <div class="why3">
+      <div class="w"><h3>Se quedan más tiempo</h3><p>Un ambiente agradable alarga la permanencia. Más tiempo dentro es más oportunidad de venta.</p></div>
+      <div class="w"><h3>Te recuerdan</h3><p>El aroma crea una firma de marca que no se copia en una foto ni en un anuncio.</p></div>
+      <div class="w"><h3>Perciben cuidado</h3><p>Un espacio que huele bien se percibe limpio y profesional antes de decir una palabra.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CÓMO FUNCIONA -->
+<section id="como">
+  <div class="wrap">
+    <div class="sh">
+      <p class="eyebrow">Cómo funciona la renta</p>
+      <h2>Nosotros ponemos el equipo. Tú solo el espacio.</h2>
+    </div>
+    <div class="steps">
+      <div class="st"><h3>Diagnóstico</h3><p>Haces el test o hablamos contigo. Definimos aroma, equipo e intensidad según tus metros y tu flujo.</p></div>
+      <div class="st"><h3>Instalación</h3><p>Llevamos e instalamos el difusor. Plug &amp; play: sin obra y sin técnico.</p></div>
+      <div class="st"><h3>Nos encargamos</h3><p>Recarga incluida, mantenimiento y soporte. Si quieres cambiar de aroma, se cambia.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PLANES -->
+<section id="planes">
+  <div class="wrap">
+    <div class="sh">
+      <p class="eyebrow">Planes de renta</p>
+      <h2>Un equipo para cada tamaño de espacio</h2>
+      <p>Todos incluyen aroma, instalación, mantenimiento y soporte. Depósito reembolsable.</p>
+    </div>
+    <div class="plg">
+      <div class="pl">
+        <h3>Vento</h3>
+        <p class="cov">Hasta 80 m²</p>
+        <p class="pr">$990 <small>/ mes</small></p>
+        <p class="bu">o cómpralo en $6,650</p>
+        <ul><li>Recepción, consultorio o local chico</li><li>Aroma incluido</li><li>Instalación y mantenimiento</li><li>Sin permanencia</li></ul>
+        <a href="#test" class="btn btn-o">Elegir Vento</a>
+      </div>
+      <div class="pl hot">
+        <span class="tag">El más elegido</span>
+        <h3>Soffio Plus</h3>
+        <p class="cov">80 – 250 m²</p>
+        <p class="pr">$1,320 <small>/ mes</small></p>
+        <p class="bu">Potencia intermedia</p>
+        <ul><li>Boutique, café u oficina</li><li>Aroma incluido</li><li>Instalación y mantenimiento</li><li>Sin permanencia</li></ul>
+        <a href="#test" class="btn btn-p">Elegir Soffio Plus</a>
+      </div>
+      <div class="pl">
+        <h3>Aria</h3>
+        <p class="cov">250 – 600 m²</p>
+        <p class="pr">$1,980 <small>/ mes</small></p>
+        <p class="bu">o cómpralo en $12,500</p>
+        <ul><li>Hotel, gym o lobby grande</li><li>Aroma incluido</li><li>Instalación y mantenimiento</li><li>Sin permanencia</li></ul>
+        <a href="#test" class="btn btn-o">Elegir Aria</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sh center"><p class="eyebrow">Preguntas frecuentes</p><h2>Lo que todo negocio pregunta</h2></div>
+    <div class="acc">
+      <details open><summary>¿El aroma está incluido en la renta?</summary>
+        <p>Sí. La renta incluye el difusor en comodato y la recarga del aroma que elijas. Nosotros monitoreamos el consumo y reponemos.</p></details>
+      <details><summary>¿Tengo que firmar por un tiempo mínimo?</summary>
+        <p>No hay permanencia forzosa. El depósito es reembolsable al terminar y devolver el equipo en buen estado.</p></details>
+      <details><summary>¿Sirve para varias sucursales?</summary>
+        <p>Sí. Manejamos esquemas multi-sucursal con el mismo aroma, para mantener una firma olfativa consistente en toda tu marca.</p></details>
+      <details><summary>¿Emiten factura?</summary>
+        <p>Sí. La renta es un gasto deducible y emitimos factura mensual con tus datos fiscales.</p></details>
+      <details><summary>¿Y si no sé qué aroma me conviene?</summary>
+        <p>Para eso es el test. Y si quieres estar seguro, agendamos una prueba en tu espacio antes de decidir: oler en tu propio local no se compara con leerlo en una página.</p></details>
+      <details><summary>¿Instalan fuera de Culiacán?</summary>
+        <p>Sí, damos servicio en todo México. Escríbenos y validamos cobertura y tiempos en tu ciudad.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="fin" id="contacto">
+  <div class="wrap">
+    <p class="eyebrow">sēpua business</p>
+    <h2>Deja que tu espacio <em>hable por ti</em>.</h2>
+    <p>Agenda una prueba sin costo: llevamos el difusor, lo instalamos y lo hueles en tu propio negocio.</p>
+    <div class="fcta">
+      <a href="#test" class="btn btn-lg" style="background:#fff;color:#1D1B21;border-color:#fff">Descubre tu aroma ideal</a>
+      <a href="https://wa.me/52XXXXXXXXXX" class="btn btn-w btn-lg">Escríbenos por WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap fr">
+    <div>
+      <a href="#" class="logo">sēpua<i style="color:#C49A5E">business</i></a>
+      <p style="margin-top:5px">El arte de aromatizar espacios.</p>
+    </div>
+    <div style="text-align:center">
+      <p><a href="mailto:hola@sepua.mx">hola@sepua.mx</a> · Culiacán, Sinaloa</p>
+      <p style="margin-top:4px;font-size:12px">Servicio e instalación en todo México</p>
+    </div>
+    <p style="font-size:12px">© 2026 sēpua</p>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky">
+  <a href="#test" class="btn btn-p">Descubre tu aroma ideal</a>
+  <a href="https://wa.me/52XXXXXXXXXX" class="btn btn-w" aria-label="WhatsApp">✆</a>
+</div>
+
+<script>
+/* ==========================================================
+   CONFIG — fragancias REALES del catálogo sepua.mx.
+   Perfiles olfativos y cobertura en m²: PROPUESTA, confirmar.
+   ========================================================== */
+const FRAGANCIAS={
+  mandarino:{nombre:"Mandarino Oriental",familia:"Cítrico oriental",
+    notas:["Mandarina","Bergamota","Fondo ámbar"],
+    why:"Un cítrico que despierta sin cansar. Da sensación de limpieza y orden desde la puerta — por eso funciona donde la gente llega con prisa o con dudas."},
+  momo:{nombre:"Momo Cypriol",familia:"Amaderado terroso",
+    notas:["Cypriol","Maderas húmedas","Fondo seco"],
+    why:"Profundo y sereno. Baja el ritmo del espacio y ancla al visitante — el perfil de los lugares a los que se viene justamente a desconectar."},
+  gamot:{nombre:"Gamot Ambar",familia:"Ámbar cálido",
+    notas:["Ámbar","Resinas","Especias dulces"],
+    why:"Envolvente y con presencia. Es el aroma que hace que un espacio se sienta caro antes de que el cliente vea el primer precio."},
+  cedro:{nombre:"Cedro Vaniglia",familia:"Amaderado dulce",
+    notas:["Cedro","Vainilla","Fondo cremoso"],
+    why:"Cálido y cercano, sin empalagar. Genera ese 'me quiero quedar otro rato' que hace que la gente pida un postre más."}
+};
+const DIFUSORES={
+  vento:{nombre:"Vento",cov:"Hasta 80 m² · cobertura estimada",renta:"$990"},
+  soffio:{nombre:"Soffio Plus",cov:"80 – 250 m² · cobertura estimada",renta:"$1,320"},
+  aria:{nombre:"Aria",cov:"250 – 600 m² · cobertura estimada",renta:"$1,980"}
+};
+const PESO_TIPO={hotel:{gamot:2,cedro:1},resto:{cedro:2,mandarino:1},spa:{momo:2,mandarino:1},
+  retail:{gamot:2,mandarino:1},oficina:{mandarino:2,momo:1},clinica:{mandarino:2,momo:1}};
+const PESO_MOOD={energia:{mandarino:3},calma:{momo:3},lujo:{gamot:3},calidez:{cedro:3}};
+
+const R={},TOTAL=4;let paso=1;
+const $=s=>document.querySelector(s);
+const steps=document.querySelectorAll('.qstep');
+const bar=$('#bar'),back=$('#back'),qc=$('#qc');
+
+const barra=()=>bar.style.width=((paso-1)/TOTAL*100)+'%';
+
+function ir(n){
+  steps.forEach(s=>s.classList.toggle('on',+s.dataset.step===n));
+  $('#res').classList.remove('on');
+  paso=n;barra();
+  qc.textContent='Pregunta '+n+' de '+TOTAL;
+  back.style.visibility=n>1?'visible':'hidden';
+}
+document.querySelectorAll('.opt').forEach(b=>{
+  b.addEventListener('click',()=>{
+    const q=b.dataset.q;
+    document.querySelectorAll('.opt[data-q="'+q+'"]').forEach(o=>o.classList.remove('sel'));
+    b.classList.add('sel');R[q]=b.dataset.v;
+    setTimeout(()=>{paso<TOTAL?ir(paso+1):resolver();},220);
+  });
+});
+back.addEventListener('click',()=>{if(paso>1)ir(paso-1)});
+
+function fragancia(){
+  const s={mandarino:0,momo:0,gamot:0,cedro:0};
+  const add=o=>{for(const k in o)s[k]+=o[k]};
+  if(PESO_MOOD[R.mood])add(PESO_MOOD[R.mood]);
+  if(PESO_TIPO[R.tipo])add(PESO_TIPO[R.tipo]);
+  return Object.keys(s).reduce((a,b)=>s[a]>=s[b]?a:b);
+}
+function difusor(){
+  let d={xs:'vento',s:'soffio',m:'soffio',l:'aria'}[R.area]||'soffio';
+  if(R.flujo==='alto'){ if(d==='vento')d='soffio'; else if(d==='soffio'&&R.area==='m')d='aria'; }
+  return d;
+}
+function resolver(){
+  const f=FRAGANCIAS[fragancia()],d=DIFUSORES[difusor()];
+  $('#rFrag').textContent=f.nombre;$('#rFrag2').textContent=f.nombre;
+  $('#rFam').textContent=f.familia;$('#rWhy').textContent=f.why;
+  $('#rNotes').innerHTML=f.notas.map(n=>'<span>'+n+'</span>').join('');
+  $('#rDif').textContent=d.nombre;$('#rCov').textContent=d.cov;$('#rPrice').textContent=d.renta;
+  steps.forEach(s=>s.classList.remove('on'));
+  $('#res').classList.add('on');
+  bar.style.width='100%';
+  qc.textContent='Tu resultado';
+  back.style.visibility='visible';
+}
+/* Envío — DEMO. Conectar a Klaviyo / Shopify Forms / CRM. */
+$('#send').addEventListener('click',()=>{
+  const mail=$('#fMail').value.trim(),nom=$('#fNom').value.trim(),tel=$('#fTel').value.trim();
+  if(!nom||(!mail.includes('@')&&!tel)){alert('Déjanos tu nombre y un correo o WhatsApp para enviarte la cotización.');return;}
+  const lead={nombre:nom,negocio:$('#fNeg').value.trim(),whatsapp:tel,email:mail,
+    tipo:R.tipo,area:R.area,mood:R.mood,flujo:R.flujo,
+    fragancia:$('#rFrag').textContent,difusor:$('#rDif').textContent};
+  console.log('LEAD →',lead); // ← POST a Klaviyo/CRM aquí
+  $('#fbox').style.display='none';$('#done').classList.add('on');
+});
+
+/* Sticky: se esconde cuando el quiz está a la vista */
+const sticky=$('#sticky');
+new IntersectionObserver(e=>sticky.classList.toggle('hide',e[0].isIntersecting),{threshold:.25})
+  .observe($('#test'));
+
+barra();
+</script>
+</body>
+</html>
